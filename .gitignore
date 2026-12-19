@@ -1,0 +1,33 @@
+﻿# Dependencies
+**/node_modules/
+
+# Production builds
+**/dist/
+**/build/
+**/coverage/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and backup files
+*.bak
+*.backup
+*.tmp
+
+# Local MySQL server public key
+backend/certs/mysql-server-public-key.pem
